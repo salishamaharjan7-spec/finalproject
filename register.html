@@ -1,0 +1,541 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameHub - Registration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #081322;
+            color: white;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 800px;
+            margin: 40px auto;
+            background: #132544;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 0 20px rgba(51, 181, 255, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #33b5ff;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 7px;
+            background: #203858;
+            color: white;
+            font-size: 16px;
+            outline: none;
+        }
+
+        input:focus,
+        select:focus {
+            border: 1px solid #33b5ff;
+        }
+
+        select option {
+            background: #132544;
+        }
+
+        .section-title {
+            color: #33b5ff;
+            margin: 30px 0 15px;
+            border-bottom: 1px solid #36506f;
+            padding-bottom: 8px;
+        }
+
+        .team-section {
+            display: none;
+        }
+
+        .player {
+            background: #1b3455;
+            padding: 15px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+        }
+
+        .player h3 {
+            color: #33b5ff;
+            margin-bottom: 12px;
+        }
+
+        .player input {
+            margin-bottom: 10px;
+        }
+
+        .terms {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .terms input {
+            width: auto;
+        }
+
+        .terms label {
+            margin: 0;
+            font-weight: normal;
+            font-size: 14px;
+        }
+
+        .button-group {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 14px 35px;
+            border: none;
+            border-radius: 8px;
+            background: #28a745;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+
+        .back {
+            display: inline-block;
+            margin-left: 10px;
+            padding: 14px 25px;
+            border: 1px solid #33b5ff;
+            border-radius: 8px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .back:hover {
+            background: #33b5ff;
+            color: #081322;
+        }
+
+        #success {
+            display: none;
+            text-align: center;
+            background: #183f28;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 25px;
+            color: #7dff9b;
+        }
+
+        @media (max-width: 600px) {
+
+            .container {
+                padding: 20px;
+                margin: 20px auto;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .button-group button,
+            .back {
+                width: 100%;
+                margin: 6px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎮 GameHub Registration</h1>
+
+        <p class="subtitle">
+            Register now and participate in your favorite tournament!
+        </p>
+
+
+        <form id="registrationForm">
+
+            <h2 class="section-title">Tournament Details</h2>
+
+            <div class="form-group">
+
+                <label for="game">Select Game</label>
+
+                <select id="game" required onchange="changeGame()">
+
+                    <option value="">-- Select Game --</option>
+
+                    <option value="Free Fire">Free Fire</option>
+
+                    <option value="PUBG Mobile">PUBG Mobile</option>
+
+                    <option value="Mobile Legends">Mobile Legends</option>
+
+                    <option value="Football">Outdoor Football</option>
+
+                    <option value="Basketball">Basketball</option>
+
+                    <option value="Cricket">Cricket</option>
+
+                    <option value="Badminton">Badminton</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="category">Category</label>
+
+                <select id="category" required>
+
+                    <option value="">-- Select Category --</option>
+
+                    <option value="Team">Team</option>
+
+                    <option value="Solo">Solo</option>
+
+                </select>
+
+            </div>
+
+            <div id="teamSection" class="team-section">
+
+                <h2 class="section-title">Team Information</h2>
+
+                <div class="form-group">
+
+                    <label for="teamName">Team Name</label>
+
+                    <input type="text"
+                           id="teamName"
+                           placeholder="Enter team name">
+                </div>
+
+                <div class="form-group">
+
+                    <label for="captain">Captain Name</label>
+
+                    <input type="text"
+                           id="captain"
+                           placeholder="Enter captain name">
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">Captain Phone</label>
+
+                    <input type="tel"
+                           id="phone"
+                           placeholder="Enter phone number">
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email</label>
+
+                    <input type="email"
+                           id="email"
+                           placeholder="Enter email address">
+                </div>
+
+                <div class="player">
+
+                    <h3>Player 1</h3>
+
+                    <input type="text"
+                           placeholder="Player Name"
+                           class="player-name">
+
+                    <input type="text"
+                           placeholder="Game ID / Player ID"
+                           class="player-id">
+
+                </div>
+
+                <div class="player">
+
+                    <h3>Player 2</h3>
+
+                    <input type="text"
+                           placeholder="Player Name"
+                           class="player-name">
+
+                    <input type="text"
+                           placeholder="Game ID / Player ID"
+                           class="player-id">
+
+                </div>
+
+                <div class="player">
+
+                    <h3>Player 3</h3>
+
+                    <input type="text"
+                           placeholder="Player Name"
+                           class="player-name">
+
+                    <input type="text"
+                           placeholder="Game ID / Player ID"
+                           class="player-id">
+
+                </div>
+
+                <div class="player">
+
+                    <h3>Player 4</h3>
+
+                    <input type="text"
+                           placeholder="Player Name"
+                           class="player-name">
+
+                    <input type="text"
+                           placeholder="Game ID / Player ID"
+                           class="player-id">
+
+                </div>
+
+                <div class="player" id="player5">
+
+                    <h3>Player 5</h3>
+
+                    <input type="text"
+                           placeholder="Player Name"
+                           class="player-name">
+
+                    <input type="text"
+                           placeholder="Game ID / Player ID"
+                           class="player-id">
+
+                </div>
+
+                <div class="player" id="player6">
+
+                    <h3>Substitute</h3>
+
+                    <input type="text"
+                           placeholder="Substitute Name"
+                           class="player-name">
+
+                    <input type="text"
+                           placeholder="Player ID"
+                           class="player-id">
+
+                </div>
+
+            </div>
+
+
+            <div id="soloSection" class="team-section">
+
+                <h2 class="section-title">Player Information</h2>
+
+                <div class="form-group">
+
+                    <label for="playerName">
+                        Full Name
+                    </label>
+
+                    <input type="text"
+                           id="playerName"
+                           placeholder="Enter your full name">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="playerPhone">
+                        Phone Number
+                    </label>
+
+                    <input type="tel"
+                           id="playerPhone"
+                           placeholder="Enter phone number">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="playerEmail">
+                        Email
+                    </label>
+
+                    <input type="email"
+                           id="playerEmail"
+                           placeholder="Enter email address">
+
+                </div>
+
+            </div>
+
+            <div class="terms">
+
+                <input type="checkbox" id="terms" required>
+
+                <label for="terms">
+                    I agree to the tournament rules and conditions.
+                </label>
+
+            </div>
+            <div class="button-group">
+
+                <button type="submit">
+                    Register Now
+                </button>
+
+                <a href="index.html" class="back">
+                    ← Back to Games
+                </a>
+
+            </div>
+
+        </form>
+
+
+        <div id="success">
+
+            <h2>🎉 Registration Successful!</h2>
+
+            <p>
+                Your tournament registration has been submitted successfully.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function changeGame() {
+
+            let game = document.getElementById("game").value;
+
+            let category = document.getElementById("category");
+
+            let teamSection = document.getElementById("teamSection");
+
+            let soloSection = document.getElementById("soloSection");
+
+            let player5 = document.getElementById("player5");
+
+            let player6 = document.getElementById("player6");
+
+
+            teamSection.style.display = "none";
+            soloSection.style.display = "none";
+
+            if (
+                game === "Free Fire" ||
+                game === "PUBG Mobile" ||
+                game === "Mobile Legends" ||
+                game === "Football" ||
+                game === "Basketball" ||
+                game === "Cricket"
+            ) {
+
+                category.value = "Team";
+
+                teamSection.style.display = "block";
+
+                player5.style.display = "block";
+                player6.style.display = "block";
+
+            }
+
+            else if (game === "Badminton") {
+
+                category.innerHTML = `
+                    <option value="">-- Select Category --</option>
+                    <option value="Singles">Singles</option>
+                    <option value="Doubles">Doubles</option>
+                `;
+
+                category.value = "";
+
+                teamSection.style.display = "none";
+
+                soloSection.style.display = "block";
+
+            }
+
+            else {
+
+                category.innerHTML = `
+                    <option value="">-- Select Category --</option>
+                    <option value="Team">Team</option>
+                    <option value="Solo">Solo</option>
+                `;
+
+            }
+
+        }
+
+
+        document.getElementById("registrationForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            document.getElementById("success").style.display = "block";
+
+            document.getElementById("success")
+                .scrollIntoView({
+                    behavior: "smooth"
+                });
+
+        });
+
+    </script>
+
+</body>
+</html>
+

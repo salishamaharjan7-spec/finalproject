@@ -1,0 +1,330 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PUBG Tournament</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #101010;
+            color: white;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 950px;
+            margin: 35px auto;
+            background: #1b1b1b;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(255, 165, 0, 0.3);
+        }
+
+        .container img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+        }
+
+        .content {
+            padding: 35px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ff9800;
+            font-size: 34px;
+            margin-bottom: 25px;
+        }
+
+        .details {
+            background: #242424;
+            padding: 20px;
+            border-left: 5px solid #ff9800;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        p {
+            margin: 10px 0;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            color: #ff9800;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #444;
+            padding-bottom: 8px;
+        }
+
+        ul {
+            margin-left: 25px;
+            line-height: 1.9;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .info-table th,
+        .info-table td {
+            border: 1px solid #555;
+            padding: 13px;
+            text-align: center;
+        }
+
+        .info-table th {
+            background: #ff9800;
+            color: #111;
+        }
+
+        .info-table tr:nth-child(even) {
+            background: #292929;
+        }
+
+        .prize-box {
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .prize {
+            flex: 1;
+            background: #242424;
+            padding: 18px;
+            text-align: center;
+            border-radius: 8px;
+            border: 1px solid #444;
+        }
+
+        .prize h3 {
+            color: #ff9800;
+            margin-bottom: 8px;
+        }
+
+        .button-group {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 28px;
+            margin: 8px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .register {
+            background: #ff9800;
+            color: #111;
+        }
+
+        .register:hover {
+            background: #e68900;
+        }
+
+        .back {
+            background: transparent;
+            color: white;
+            border: 1px solid #ff9800;
+        }
+
+        .back:hover {
+            background: #ff9800;
+            color: #111;
+        }
+
+        @media (max-width: 600px) {
+
+            .content {
+                padding: 20px;
+            }
+
+            .container img {
+                height: 220px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            .prize-box {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <img src="https://play-lh.googleusercontent.com/O8jPCZ2EXAt7wGlbZhkhA-3vPIWVBpz8tZrRnsr7uVeqp0UD1AQwIEl_N9So80kdp8gDvIksC64GypylkQV_"
+             alt="PUBG Mobile Tournament">
+
+        <div class="content">
+
+            <h1>🔥 PUBG Mobile Championship 2026</h1>
+
+            <div class="details">
+
+                <p><strong>📍 Venue:</strong> Heritage Garden, Kathmandu</p>
+
+                <p><strong>📅 Date:</strong> 25 August 2026</p>
+
+                <p><strong>⏰ Time:</strong> 1:00 PM Onwards</p>
+
+                <p><strong>💰 Entry Fee:</strong> Rs. 2000 Per Team</p>
+
+                <p><strong>👥 Team:</strong> 4 Players + 1 Substitute</p>
+
+                <p><strong>🎮 Game:</strong> PUBG Mobile</p>
+
+                <p><strong>🏆 Prize Pool:</strong> Rs. 40,000</p>
+
+            </div>
+
+
+            <h2>About The Tournament</h2>
+
+            <p>
+                Welcome to the PUBG Mobile Championship 2026!
+                Gather your squad, develop your strategy and fight your way
+                to the final circle. Compete with skilled players and prove
+                that your squad has what it takes to become the champion.
+            </p>
+
+
+            <h2>🎯 Tournament Rules</h2>
+
+            <ul>
+                <li>Only registered teams can participate.</li>
+                <li>Each team must have 4 active players.</li>
+                <li>Players must arrive 30 minutes before the match.</li>
+                <li>Hacks, cheats and unauthorized software are strictly prohibited.</li>
+                <li>All matches will be played in Squad Mode.</li>
+                <li>Players must use their registered PUBG accounts.</li>
+                <li>Unsportsmanlike behavior may result in disqualification.</li>
+                <li>The organizer's decision will be final.</li>
+            </ul>
+
+
+            <h2>🏆 Prize Distribution</h2>
+
+            <div class="prize-box">
+
+                <div class="prize">
+                    <h3>🥇 1st Place</h3>
+                    <p>Rs. 30,000</p>
+                    <p>🏆 Trophy</p>
+                </div>
+
+                <div class="prize">
+                    <h3>🥈 2nd Place</h3>
+                    <p>Rs. 10,000</p>
+                    <p>🥈 Medal</p>
+                </div>
+
+            </div>
+
+
+            <h2>📅 Tournament Schedule</h2>
+
+            <table class="info-table">
+
+                <tr>
+                    <th>Activity</th>
+                    <th>Time</th>
+                </tr>
+
+                <tr>
+                    <td>Team Check-in</td>
+                    <td>12:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Briefing</td>
+                    <td>12:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Match 1</td>
+                    <td>1:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Match 2</td>
+                    <td>2:30 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Match 3</td>
+                    <td>4:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Final Match</td>
+                    <td>6:00 PM</td>
+                </tr>
+
+                <tr>
+                    <td>Award Ceremony</td>
+                    <td>7:30 PM</td>
+                </tr>
+
+            </table>
+
+
+            <h2>📞 Contact Us</h2>
+
+            <p>📱 9800000000</p>
+
+            <p>📧 gamehub@gmail.com</p>
+
+
+            <div class="button-group">
+
+                <a href="register.html" class="btn register">
+                    Register Your Squad
+                </a>
+
+                <a href="games.html" class="btn back">
+                    ← Back to Games
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
