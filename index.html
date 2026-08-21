@@ -2,6 +2,7 @@
 <html>
 <head>
     <title>Welcome</title>
+
     <style>
         body{
             font-family: Arial, sans-serif;
@@ -11,37 +12,47 @@
             padding-top: 150px;
             font-size: 30px;
         }
+
         .logo-image{
-             position: absolute;
-             top: 20px;
-             left: 30px;
-        }
-        .logo-image img{
-             width: 120px;
-             height: 120px;
-             border-radius: 50%; 
+            position: absolute;
+            top: 20px;
+            left: 30px;
         }
 
-        a{
+        .logo-image img{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+        button{
             text-decoration: none;
             background: white;
             color: #4CAF50;
             padding: 12px 25px;
+            border: none;
             border-radius: 5px;
             font-size: 20px;
+            cursor: pointer;
         }
     </style>
 </head>
+
 <body>
+
     <div class="logo-image">
-        <img src="c:\Users\Lenovo\Downloads\main logo.png>
+        <img src="main logo.png" alt="Game Hub Logo">
     </div>
-    <div class="logo"> GAME HUB </div>
+
+    <div class="logo">GAME HUB</div>
 
     <h1>Welcome to Game Hub!</h1>
+
     <p>Manage and book your events easily.</p>
 
-    <a href="login.html">Get Started</a>
+    <button onclick="window.location.href='login.php'">
+        Get Started
+    </button>
 
 </body>
 </html>
