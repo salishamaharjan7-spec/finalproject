@@ -3,8 +3,12 @@ session_start();
 include "db.php";
 
 $error = "";
+$success ="";
 
-if (isset($_POST['login'])) {
+if (isset($_POST['login'])) { 
+     if ($conn !== false) {
+        $success = "Database connected successfully!";
+    }
 
     $email = $_POST['email'];
     $password = $_POST['password'];

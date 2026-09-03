@@ -13,6 +13,4 @@ if ($conn === false) {
     die("Database connection failed:<br>");
     print_r(sqlsrv_errors());
 }
-
-echo "Database connected successfully!";
 ?>
